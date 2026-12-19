@@ -49,6 +49,6 @@ cmake --build build -j
 | `/reset` | POST | Goleste datele din memorie |
 | [ruta temei] | [metoda] | [descriere] |
 
-## Decizii de implementare pentru proiect
+## Decizii de implementare
 
 [Doua-trei decizii tehnice pe care le-ati luat si motivul fiecareia.]
